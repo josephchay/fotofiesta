@@ -2,6 +2,10 @@
 
 Alternative photography library (Mockup Stage) for https://unsplash.com/. 
 
+## Anecdote
+
+Explore an endless gallery of captivating photography that surrounds you. Immerse yourself in the beauty of an infinite scrolling showcase
+
 ## Prerequisites
 
 ### API Keys
@@ -40,4 +44,4 @@ npm i
 npm start
 ```
 
-Paste your Unsplash Access Key into the terminal when prompted. *Do not use your Secret Key.*
+Paste your Unsplash Access Key into the terminal when prompted. ***Do not use your Secret Key.***
